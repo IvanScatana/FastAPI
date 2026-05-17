@@ -4,7 +4,7 @@ import base64
 from PIL import Image
 import io
 
-API_URL = "http://127.0.0.1:8000"
+API_URL = "http://111.88.154.212:8000"
 
 st.title("🐱🐶 Детекция кошек и собак")
 
