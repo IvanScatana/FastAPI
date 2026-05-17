@@ -1,1 +1,3 @@
-fastapi uvicorn streamlit requests Pillow opencv-python-headless torch torchvision detectron2
+streamlit
+requests
+Pillow
